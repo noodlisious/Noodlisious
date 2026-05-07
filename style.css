@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    background-color: #be5c00; /* soft orange */
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; /* logo left, links right */
+    align-items: center; /* vertically center everything */
+    padding: 15px 30px;
+    background-color: #be5c00; /* soft orange */
+}
+
+nav a {
+    margin-left: 25px;
+    color: white;
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 26px;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('images/background.jpg') center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+}
+
+.hero-text {
+    position: relative;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 50px;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    background: #ff7a00;
+    border: none;
+    color: black;
+    cursor: pointer;
+}
+
+/* MENU */
+.menu {
+    padding: 100px 40px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.menu-card {
+    background: #111;
+    padding: 20px;
+    border-left: 5px solid #ff7a00;
+    border-radius: 10px;
+}
+
+.menu-card h3 {
+    background: #ff7a00;
+    color: black;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 8px;
+}
+
+.menu-card li {
+    display: flex;
+    justify-content: space-between;
+    margin: 10px 0;
+}
+
+/* IMAGE */
+.image-circle img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 5px solid #ff7a00;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.image-circle img:hover {
+    transform: scale(1.1);
+}
+
+/* INFO */
+.info {
+    padding: 60px;
+    text-align: center;
+}
+
+.info h2 {
+    background: #ff7a00;
+    color: black;
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 8px;
+}
+
+/* ORDER */
+.order {
+    text-align: center;
+    padding: 60px;
+}
+
+.order button {
+    padding: 15px 30px;
+    background: #ff7a00;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #333;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+button {
+    transition: 0.3s ease;
+}
+
+/* ORANGE HOVER */
+button:hover {
+    color: black;
+    transform: scale(1.05);
+}
+
+nav a {
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: black;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: #ff7a00;
+    bottom: -5px;
+    left: 0;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+button:hover {
+    background: #ff7a00;
+    color: black;
+    box-shadow: 0 0 15px #ff7a00;
+}
+
+/* FEATURED SECTION */
+.featured {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px 40px;
+    background: #0a0a0a;
+    flex-wrap: wrap;
+}
+
+/* TEXT */
+.featured-text {
+    max-width: 500px;
+}
+
+.featured-text h2 {
+    color: #ff7a00;
+    margin-bottom: 10px;
+}
+
+.featured-text h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.featured-text p {
+    opacity: 0.7;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: block;
+    font-size: 28px;
+    color: #ff7a00;
+    margin-bottom: 20px;
+}
+
+/* IMAGE */
+.featured-image img {
+    width: 350px;
+    border-radius: 20px;
+    transition: 0.4s;
+}
+
+.featured-image img:hover {
+    transform: scale(1.05);
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .featured {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .featured-image img {
+        width: 90%;
+        margin-top: 20px;
+    }
+}
+
+/* GLOW BUTTON */
+.featured-text button {
+    background: #ff7a00;
+    color: black;
+    border: none;
+    padding: 12px 30px;
+    cursor: pointer;
+    border-radius: 30px;
+    font-weight: bold;
+
+    /* glow effect */
+    box-shadow: 0 0 10px #ff7a00, 0 0 20px #ff7a00;
+    transition: 0.3s ease;
+}
+
+/* HOVER = stronger glow */
+.featured-text button:hover {
+    box-shadow: 0 0 20px #ff7a00, 0 0 40px #ff7a00;
+    transform: scale(1.05);
+}
+
+/* PULSE ANIMATION */
+@keyframes glowPulse {
+    0% {
+        box-shadow: 0 0 10px #ff7a00;
+    }
+    50% {
+        box-shadow: 0 0 30px #ff7a00;
+    }
+    100% {
+        box-shadow: 0 0 10px #ff7a00;
+    }
+}
+
+.featured-text button {
+    animation: glowPulse 2s infinite;
+}
+
+html, body {
+    overflow-x: hidden;  /* ❌ no horizontal scroll */
+}
+
+.menu {
+    padding: 100px 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.menu-card {
+    background: #111;
+    padding: 30px;              /* 👈 more space inside */
+    border-radius: 15px;
+    border-top: 3px solid #ff7a00;
+
+    min-height: 260px;          /* 👈 makes cards taller */
+    width: 100%;                /* 👈 full width in grid */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(255,122,0,0.3);
+}
+
+.image-circle img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 5px solid #ff7a00;
+    object-fit: cover;
+    transition: 0.4s;
+    margin: 0 10px;
+}
+
+.image-circle img:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #ff7a00;
+}
+
+/* Ensure the container is flex or grid */
+.menu {
+  display: flex;          /* or display: grid; depending on your layout */
+  flex-wrap: wrap;        /* allows items to move to next row */
+  gap: 20px;              /* space between cards */
+}
+
+/* Control the visual order of the
+
+.cards */
+
+.stock-alert {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.stock-alert img {
+    width: 90%;
+    max-width: 900px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 102, 0, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.stock-alert img:hover {
+    transform: scale(1.03);
+}
+
+/* 🌐 Desktop Navbar */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black; /* Noodlisious theme */
+    padding: 12px;
+}
+
+/* 🍜 Links */
+nav a {
+    margin: 0 18px;
+    color: orange; /* matches your orange/black theme */
+    text-decoration: none;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* ✨ Hover effect */
+nav a:hover {
+    color: white;
+    text-shadow: 0 0 10px orange;
+}
+
+/* 📱 MOBILE FIX */
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    nav a {
+        margin: 5px 10px;
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAV */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.menu-hero {
+    height: 50vh;
+    background: url('images/background.jpg') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu-hero h2 {
+    font-size: 50px;
+}
+
+/* FILTERS */
+.filters {
+    text-align: center;
+    padding: 30px;
+}
+
+.filters button {
+    margin: 5px;
+    padding: 10px 20px;
+    border: 1px solid #ff7a00;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover {
+    background: #ff7a00;
+    color: black;
+}
+
+/* GRID */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+/* CARD */
+.menu-item {
+    background: #111;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px rgba(255,122,0,0.5);
+}
+
+/* CONTENT */
+.content {
+    padding: 20px;
+}
+
+.content span {
+    display: block;
+    margin: 10px 0;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.content button {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: white;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.content button:hover {
+    background: #ff7a00;
+}
+
+/* FLOATING BUTTON */
+.floating-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 15px 20px;
+    background: #ff7a00;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}

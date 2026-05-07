@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Noodlisious Menu</title>
+<link rel="stylesheet" href="menu.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<header>
+    <h1>NOODLISIOUS</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="#">Order</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="menu-hero">
+    <div class="overlay"></div>
+    <h2>Our Menu</h2>
+</section>
+
+<!-- FILTERS -->
+<section class="filters">
+    <button onclick="filterMenu('all')">All</button>
+    <button onclick="filterMenu('noodles')">Noodles</button>
+    <button onclick="filterMenu('dumplings')">Dumplings</button>
+</section>
+
+<!-- MENU GRID -->
+<section class="menu-grid">
+
+    <!-- NOODLES -->
+    <div class="menu-item" data-category="noodles">
+        <img src="images/noodles.jpg">
+        <div class="content">
+            <h3>Vegetable Noodles</h3>
+            <p>Fresh vegetables with signature sauce</p>
+            <span>R50</span>
+            <button onclick="orderItem('Vegetable Noodles - R50')">Order</button>
+        </div>
+    </div>
+
+    <div class="menu-item" data-category="noodles">
+        <img src="images/noodles.jpg">
+        <div class="content">
+            <h3>Chicken Noodles</h3>
+            <p>Juicy chicken with bold flavour</p>
+            <span>R75</span>
+            <button onclick="orderItem('Chicken Noodles - R75')">Order</button>
+        </div>
+    </div>
+
+    <!-- DUMPLINGS -->
+    <div class="menu-item" data-category="dumplings">
+        <img src="images/dumplings.jpg">
+        <div class="content">
+            <h3>Chicken Dumplings (6)</h3>
+            <p>Served with soy & chilli oil</p>
+            <span>R75</span>
+            <button onclick="orderItem('Chicken Dumplings - R75')">Order</button>
+        </div>
+    </div>
+
+    <div class="menu-item" data-category="dumplings">
+        <img src="images/dumplings.jpg">
+        <div class="content">
+            <h3>Prawn Dumplings (6)</h3>
+            <p>Soft, juicy, full of flavour</p>
+            <span>R75</span>
+            <button onclick="orderItem('Prawn Dumplings - R75')">Order</button>
+        </div>
+    </div>
+
+</section>
+
+<!-- FLOATING ORDER BUTTON -->
+<button class="floating-btn" onclick="quickOrder()">🍜 Order Now</button>
+
+<script src="menu.js"></script>
+</body>
+</html>
